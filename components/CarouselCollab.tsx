@@ -23,13 +23,13 @@ const CarouselCollab = async ({ BUCKET, PREFIX }: params) => {
               key={f.id}
               className='snap-center flex shrink-0 w-[80vw] rounded-lg overflow-hidden bg-background md:w-[40vw] lg:w-[30vw]'
             >
-              <div className='relative w-full h-[60vh]'>
+              <div className='relative w-full h-[40vh]'>
                 <Image
                   src={url}
                   alt={f.name}
                   fill
                   className='object-cover'
-                  priority={index < 3 ? true : false}
+                  preload={index < 3 ? true : false}
                   loading={index < 3 ? 'eager' : 'lazy'}
                   sizes='(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'
                 />

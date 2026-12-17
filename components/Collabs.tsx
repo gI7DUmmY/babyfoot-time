@@ -6,7 +6,7 @@ import { Button } from './ui/button'
 
 const Collabs = () => {
   const urlCollab =
-    'https://dcfrapzcynqcwwybaesu.supabase.co/storage/v1/object/public/assets/collabs/sethtwo/collab-sethtwo_00.png'
+    'https://dcfrapzcynqcwwybaesu.supabase.co/storage/v1/object/public/assets/collabs/sethtwo_01/collab-sethtwo_00.png'
 
   return (
     <section className='w-full p-1 flex flex-col items-center gap-6 lg:mx-auto'>

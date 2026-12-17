@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button'
 
 const page = () => {
   return (
-    <section className='pt-20'>
+    <section className='pt-10'>
       <h1 className='mb-4 text-2xl font-playfair font-semibold leading-none tracking-tight text-orange2 uppercase text-center lg:text-4xl'>
         <FaFaceGrinStars className='inline mr-3 align-text-top' />
         Nos Collaborations{' '}
@@ -22,7 +22,7 @@ const page = () => {
         }
       >
         <CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo_01' />
-        {/*<CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo_02' />*/}
+        <CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo_02' />
       </Suspense>
 
       <div className='w-full flex justify-center mt-4'>
