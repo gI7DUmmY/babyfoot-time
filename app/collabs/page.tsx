@@ -21,7 +21,8 @@ const page = () => {
           <Skeleton className='w-[80vw] h-[60vh] md:w-[40vw] lg:w-[30vw] rounded-lg mx-auto' />
         }
       >
-        <CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo' />
+        <CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo_01' />
+        {/*<CarouselCollab BUCKET='assets' PREFIX='collabs/sethtwo_02' />*/}
       </Suspense>
 
       <div className='w-full flex justify-center mt-4'>
